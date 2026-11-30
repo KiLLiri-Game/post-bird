@@ -1,14 +1,48 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#a9a6c2"><meta name="description" content="Post Bird — a cozy post-apocalyptic pigeon post office game about letters, care, and connection.">
-<title>Post Bird — Official Game Website</title>
-<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a9a7c7"><meta name="description" content="Post Bird — a cozy post-apocalyptic pigeon post office game about letters, care, and connection.">
+<meta property="og:title" content="Post Bird — Official Game Website"><meta property="og:description" content="The world fell silent. But people still have things to say."><meta property="og:type" content="website"><meta property="og:image" content="https://killiri-game.github.io/assets/social-preview.webp">
+<title>Post Bird — Official Game Website</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preload" as="image" href="assets/world.webp"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
 </head>
-<body><main class="scene">
-<nav class="side" aria-label="Game links"><a class="support" href="https://killiri-game.github.io/post-bird-feedback/" target="_blank" rel="noopener" data-i="support">Support</a><a class="small-wish" href="https://store.steampowered.com/app/5636190/Post_Bird/" target="_blank" rel="noopener" data-i="short">Wishlist</a></nav>
-<div class="social"><a class="x" href="https://x.com/KitSelwc09" target="_blank" rel="noopener" aria-label="X"><span>X</span></a><a class="youtube" href="https://www.youtube.com/@KiLLiri0" target="_blank" rel="noopener" aria-label="YouTube"><span>▶</span></a></div>
-<div class="language"><label for="lang" class="sr" data-i="language">Language</label><span aria-hidden="true">🌐</span><select id="lang"><option value="en">English</option><option value="ru">Русский</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh-CN">简体中文</option><option value="es-ES">Español (España)</option><option value="pl">Polski</option><option value="ja">日本語</option></select></div>
-<section class="hero" aria-labelledby="game-title"><h1 id="game-title" class="sr">Post Bird</h1><div class="mobile-logo" aria-hidden="true"></div><p class="tagline" data-i="tag">The world fell silent. But people still have things to say.</p><div class="actions"><a class="wish" href="https://store.steampowered.com/app/5636190/Post_Bird/" target="_blank" rel="noopener" data-i="wish">Wishlist on Steam</a><a class="trailer" href="https://www.youtube.com/watch?v=iOdsgkwkc2Y" target="_blank" rel="noopener" data-i="trailer">Watch Trailer</a></div><p class="description" data-i="desc">A cozy post-apocalyptic pigeon post office game about letters, care, and connection.</p></section>
-</main></body></html>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-library" aria-hidden="true"><defs>
+<symbol id="steam" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.4 0 .4 5.2.1 11.6l6.5 2.7a3.5 3.5 0 0 1 2-.6l2.9-4.2v-.1a4.8 4.8 0 1 1 4.8 4.8h-.1l-4.1 2.9a3.5 3.5 0 0 1-7 0L.6 15.3A12 12 0 1 0 12 0zm-3.1 19.7a2.7 2.7 0 0 0 2.1-3.5 2.7 2.7 0 0 0-3.5-1.5l1.5.6a2 2 0 0 1-1.5 3.7l-1.4-.6a2.7 2.7 0 0 0 2.8 1.3zm7.4-7a3.3 3.3 0 1 0 0-6.6 3.3 3.3 0 0 0 0 6.6zm0-.8a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+<symbol id="discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.3 4.4a19.8 19.8 0 0 0-4.8-1.5l-.6 1.2a17.5 17.5 0 0 0-5.8 0l-.6-1.2a19.7 19.7 0 0 0-4.8 1.5C.7 8.8-.2 13 .3 17.1a19.8 19.8 0 0 0 5.9 3l1.2-2a12 12 0 0 1-1.9-.9l.5-.4a14.3 14.3 0 0 0 12 0l.5.4-1.9.9 1.2 2a19.7 19.7 0 0 0 5.9-3c.6-4.8-1-9-3.4-12.7zM8 14.7c-1.2 0-2-1.1-2-2.4s.8-2.3 2-2.3 2.1 1.1 2.1 2.3-.9 2.4-2.1 2.4zm8 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.3 2.1-2.3 2 1.1 2 2.3-.8 2.4-2 2.4z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.7 5.6 22H2.4l7.3-8.5L2 2h6.5l4.4 6.6L18.9 2zm-1.1 18h1.7L7.5 3.9H5.7L17.8 20z"/></symbol>
+<symbol id="youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 3.8a1 1 0 0 0-1.5.9v14.6a1 1 0 0 0 1.5.9l12-7.3a1 1 0 0 0 0-1.8z"/></symbol>
+<symbol id="mail" viewBox="0 0 32 24"><rect x="1.5" y="1.5" width="29" height="21" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m2 3 14 12L30 3M2 21l9-8m19 8-9-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="feather" viewBox="0 0 24 24"><path d="M3 21 17 7m-9 9c-2-4 0-8 4-11 3-2 6-2 10-3-1 6-3 11-7 13-2 1-4 2-7 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m12 12 1-5m1 3 5-1" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M5 7h14M5 17h14" stroke="currentColor" stroke-width="1.3" fill="none"/></symbol>
+<symbol id="laurel" viewBox="0 0 90 140"><path d="M80 132C36 112 18 70 34 12" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="currentColor"><path d="M35 26C24 10 32 3 40 0c1 13-1 19-5 26ZM28 43C11 37 9 25 12 16c13 7 19 15 16 27ZM28 61C10 58 2 48 3 37c16 4 25 11 25 24ZM33 79C15 80 5 69 3 59c16 0 29 7 30 20ZM42 97C25 102 11 94 7 84c15-4 29 0 35 13ZM56 114C39 123 26 116 19 107c15-8 29-5 37 7ZM70 125C57 139 43 138 34 132c11-12 25-14 36-7ZM30 45c1-16 9-25 20-26 0 14-7 24-20 26ZM30 64c1-17 11-24 22-24-2 14-10 23-22 24ZM35 82c2-17 12-24 23-22-3 14-11 22-23 22ZM45 101c2-16 12-23 24-21-4 13-12 21-24 21ZM58 116c1-15 9-23 20-24-1 13-8 22-20 24Z"/></g></symbol>
+</defs></svg>
+<main class="page">
+ <div class="world" aria-hidden="true"></div><div class="veil" aria-hidden="true"></div>
+ <div class="atmosphere" aria-hidden="true"><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="cloud cloud-three"></div><div class="glow glow-left"></div><div class="glow glow-right"></div><div id="motes"></div></div>
+ <header class="topbar">
+  <nav class="signs" aria-label="Game navigation" data-label="navigation">
+   <a class="wood-sign" href="https://killiri-game.github.io/post-bird-feedback/" target="_blank" rel="noopener"><span data-i="support">Support</span><svg aria-hidden="true"><use href="#feather"/></svg></a>
+   <a class="wood-sign" href="https://store.steampowered.com/app/5636190/Post_Bird/" target="_blank" rel="noopener"><span data-i="short">Wishlist</span><svg aria-hidden="true"><use href="#steam"/></svg></a>
+  </nav>
+  <div class="tools"><nav class="socials" aria-label="Social media" data-label="socials">
+   <a class="stamp" href="https://discord.gg/Dqq7ytutvg" target="_blank" rel="noopener" aria-label="Discord" title="Discord"><svg aria-hidden="true"><use href="#discord"/></svg></a>
+   <a class="stamp" href="https://x.com/KitSelwc09" target="_blank" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a>
+   <a class="stamp" href="https://www.youtube.com/@KiLLiri0" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
+  </nav><label class="language"><svg aria-hidden="true"><use href="#globe"/></svg><span class="sr" data-i="language">Language</span><select id="lang"><option value="en">English</option><option value="ru">Русский</option><option value="pt-BR">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh-CN">简体中文</option><option value="es-ES">Español (España)</option><option value="pl">Polski</option><option value="ja">日本語</option></select></label></div>
+ </header>
+ <section class="hero" aria-labelledby="game-title">
+  <div class="mascot"><div class="mascot-halo"></div><img src="assets/pigeon.webp" alt="" width="484" height="277" fetchpriority="high"><i class="spark spark-a"></i><i class="spark spark-b"></i><i class="spark spark-c"></i></div>
+  <div class="brand"><svg class="laurel" aria-hidden="true"><use href="#laurel"/></svg><div class="brand-center"><h1 id="game-title">POST BIRD</h1><div class="mail-divider" aria-hidden="true"><span></span><svg><use href="#mail"/></svg><span></span></div></div><svg class="laurel right" aria-hidden="true"><use href="#laurel"/></svg></div>
+  <p class="tagline" data-i="tag">The world fell silent. But people still have things to say.</p>
+  <div class="actions">
+   <a class="cta primary" href="https://store.steampowered.com/app/5636190/Post_Bird/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#steam"/></svg><span data-i="wish">Wishlist on Steam</span></a>
+   <a class="cta secondary" id="trailer-link" href="https://www.youtube.com/watch?v=iOdsgkwkc2Y" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-i="trailer">Watch Trailer</span></a>
+  </div>
+  <div class="description"><div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div><p data-i="desc">A cozy post-apocalyptic pigeon post office game about letters, care, and connection.</p><div class="ornament short" aria-hidden="true"><span></span><i></i><span></span></div></div>
+ </section>
+ <footer><span data-i="official">Official game website</span><span aria-hidden="true">·</span><a href="https://killiri-game.github.io/post-bird-feedback/" target="_blank" rel="noopener" data-i="support">Support</a></footer>
+</main>
+<dialog id="trailer-modal" aria-labelledby="trailer-title"><div class="modal-head"><h2 id="trailer-title" data-i="trailer">Watch Trailer</h2><button class="close" id="close-trailer" type="button" aria-label="Close" data-label="close">×</button></div><div class="video" id="video"></div><a class="external" href="https://www.youtube.com/watch?v=iOdsgkwkc2Y" target="_blank" rel="noopener" data-i="external">Open on YouTube ↗</a></dialog>
+</body></html>
