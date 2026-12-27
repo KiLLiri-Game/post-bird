@@ -21,3 +21,9 @@
 @media(min-width:950px) and (min-height:560px){.actions{max-width:720px}.hero{margin-bottom:11vh}}
 /* Correctly anchor light halos to the lanterns in the cover-scaled illustration. */
 .glow-left{bottom:auto;top:calc(var(--art-height)*.70 - (var(--art-height) - 100vh)*.38 - 6.5vw);left:calc(50% - var(--art-width)*.405 - 6.5vw)}.glow-right{bottom:auto;top:calc(var(--art-height)*.62 - (var(--art-height) - 100vh)*.38 - 6.5vw);left:calc(50% + var(--art-width)*.23 - 6.5vw)}
+.imho{text-align:center}
+.imho a{display:inline-block;white-space:nowrap;padding:5px 11px;border:1px solid var(--gold);border-radius:999px;background:var(--cream);color:var(--ink);font:bold .9rem/1.25 var(--ui);text-shadow:none;box-shadow:0 2px 5px #40221c66}
+.imho a span{color:#984b1e}
+.imho a:is(:hover,:focus-visible){background:#fff9ed}
+.imho a:focus-visible{outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+@media(max-width:480px){footer{flex-wrap:wrap}.imho{flex-basis:100%}}
